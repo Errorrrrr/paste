@@ -1,2 +1,8 @@
 .build/
 dist/
+
+# macOS Finder metadata
+.DS_Store
+
+# Local CodeGraph index and caches
+.codegraph/
